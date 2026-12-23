@@ -653,7 +653,7 @@ h1,h2,h3,p{text-wrap:balance}
   // so the music starts on the first interaction anywhere, even on the landing page.
   var MUSIC_FILE = 'music.mp3';
   var song = null, mode = null, songBad = false, userPaused = false, fadeT = null; // mode: 'file' or 'synth'
-  var SONG_LEVEL = 0.4;   // background level (1 = full volume)
+  var SONG_LEVEL = 0.25;   // background level (1 = full volume)
   var SONG_TONE = 3200;   // softens the brightest highs, in Hz
   var songCtx = null, songGain = null;
   var isIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
