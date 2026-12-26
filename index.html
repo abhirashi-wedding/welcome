@@ -56,12 +56,12 @@ h1,h2,h3,p{text-wrap:balance}
 /*v2*/.vmed,.vtx{transition:opacity .9s ease,transform 1.3s cubic-bezier(.16,1,.3,1)}.vw .vmed{opacity:0;transform:scale(.5) rotate(-140deg)}.vw .vtx{opacity:0;transform:translateY(22px)}.vw.arrive .vmed,.vw.arrive .vtx{opacity:1;transform:none}.vhalo{position:absolute;left:50%;top:50%;width:180%;height:180%;margin:-90% 0 0 -90%;border-radius:50%;background:radial-gradient(circle,rgba(242,207,134,.6),rgba(242,207,134,0) 64%);animation:halo 2.8s ease-in-out infinite;pointer-events:none}@keyframes halo{0%,100%{opacity:.4;transform:scale(.9)}50%{opacity:1;transform:scale(1.08)}}.mpin{transform:translateY(-30px);opacity:0;transition:transform .9s cubic-bezier(.34,1.56,.64,1),opacity .4s}.pinon .mpin{transform:none;opacity:1}.mlabel{opacity:0;transition:opacity .7s .55s}.pinon .mlabel{opacity:1}.mapcard{animation:mglow 3.4s ease-in-out infinite}@keyframes mglow{0%,100%{box-shadow:0 12px 28px rgba(120,70,30,.10),0 0 0 0 rgba(201,151,63,0)}50%{box-shadow:0 12px 28px rgba(120,70,30,.14),0 0 0 6px rgba(201,151,63,.16)}}.mapbtn{position:relative;overflow:hidden;box-shadow:0 6px 16px rgba(15,92,85,.28)}.mapbtn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.38),rgba(255,255,255,0));animation:mshine 3.8s ease-in-out infinite}@keyframes mshine{0%,55%{left:-60%}100%{left:130%}}@media (prefers-reduced-motion:reduce){.vhalo,.mapcard,.mapbtn::after{animation:none}.mpin,.mlabel{opacity:1;transform:none}}/*/v2*/
 /*tag*/.tagbtn{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}.tagbtn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(120,70,30,.12);background:#FFFFFF}.tagbtn:active{transform:scale(.98)}/*/tag*/
 
-/*lang*/#lang{position:absolute;top:calc(30px + env(safe-area-inset-top,0px));right:30px;z-index:24;display:flex;padding:3px;border-radius:999px;border:1px solid rgba(201,151,63,.75);background:rgba(255,248,238,.94)}#lang button{min-width:44px;min-height:34px;padding:0 13px;border:0;border-radius:999px;background:transparent;color:#0F5C55;font:400 14px/1.2 'Marcellus','Tiro Devanagari Sanskrit',serif;cursor:pointer;transition:background .25s,color .25s}#lang button[aria-pressed=true]{background:#0F5C55;color:#FFF8EE}#lang button:focus-visible{outline:2px solid #C9973F;outline-offset:2px}
-html[lang=hi] .hi-text,html[lang=hi] [data-say]{font-family:'Tiro Devanagari Hindi','Tiro Devanagari Sanskrit',serif!important;letter-spacing:0!important;text-transform:none!important}html[lang=hi] .hi-name{font-family:'Amita','Tiro Devanagari Hindi',serif!important;letter-spacing:0!important;line-height:1.5!important}html[lang=hi] .hi-small,html[lang=hi] [data-say]{font-size:13px!important}html[lang=hi] .hi-dup{display:none!important}/*/lang*/
+/*lang*/#lang{position:absolute;top:calc(30px + env(safe-area-inset-top,0px));right:30px;z-index:24;display:flex;padding:3px;border-radius:999px;border:1px solid rgba(201,151,63,.75);background:rgba(255,248,238,.94)}#lang button{min-width:42px;min-height:34px;padding:0 11px;border:0;border-radius:999px;background:transparent;color:#0F5C55;font:400 14px/1.2 'Marcellus','Tiro Devanagari Sanskrit',serif;cursor:pointer;transition:background .25s,color .25s}#lang button[aria-pressed=true]{background:#0F5C55;color:#FFF8EE}#lang button:focus-visible{outline:2px solid #C9973F;outline-offset:2px}
+html:not([lang=en]) .hi-text,html:not([lang=en]) [data-say]{font-family:'Tiro Devanagari Hindi','Tiro Devanagari Sanskrit',serif!important;letter-spacing:0!important;text-transform:none!important}html:not([lang=en]) .hi-name{font-family:'Amita','Tiro Devanagari Hindi',serif!important;letter-spacing:0!important;line-height:1.5!important}html:not([lang=en]) .hi-small,html:not([lang=en]) [data-say]{font-size:13px!important}html:not([lang=en]) .hi-dup{display:none!important}@media (max-width:700px){#lang{top:calc(38px + env(safe-area-inset-top,0px));right:auto;left:50%;transform:translateX(-50%);padding:0;border:0;background:none;white-space:nowrap}#lang button{position:relative;min-width:0;min-height:40px;padding:0 10px;font-size:13.5px;color:#8C6420}#lang button+button::before{content:'';position:absolute;left:-2px;top:50%;width:4px;height:4px;margin-top:-2px;background:#C9973F;transform:rotate(45deg)}#lang button[aria-pressed=true]{background:none;color:#A3245A}#lang button[aria-pressed=true]::after{content:'';position:absolute;left:10px;right:10px;bottom:7px;height:1.5px;border-radius:2px;background:#A3245A}}@media (max-width:700px) and (max-height:740px){section[aria-label] > img.rise{height:41vh!important;margin-top:44px!important}}/*/lang*/
 </style>
 </head>
 <body>
-<div style="position: relative; min-height: 100vh; background: rgb(255, 248, 238); overflow-x: clip;"><div id="lang" role="group" aria-label="Language / भाषा"><button type="button" data-lang="en" lang="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिंदी</button></div>
+<div style="position: relative; min-height: 100vh; background: rgb(255, 248, 238); overflow-x: clip;"><div id="lang" role="group" aria-label="Language / भाषा"><button type="button" data-lang="en" lang="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिंदी</button><button type="button" data-lang="mwr" lang="mwr" aria-pressed="false">मारवाड़ी</button></div>
 <section aria-label="Invitation cover" style="position: relative; height: 100svh; min-height: 600px; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 24px; box-sizing: border-box; transition: opacity 1.3s, transform 1.3s, filter 1.3s; opacity: 1; transform: none; filter: none;">
 <div aria-hidden="true" style="position: absolute; inset: 0px; background: rgb(246, 226, 214);"></div>
 <div aria-hidden="true" class="jaali" style="position: absolute; inset: 0px; background-color: rgba(255, 248, 238, 0.88);"></div>
@@ -596,8 +596,10 @@ html[lang=hi] .hi-text,html[lang=hi] [data-say]{font-family:'Tiro Devanagari Hin
     if (to) $$('.guest-name').forEach(function (el) { el.textContent = to.slice(0, 40); });
   } catch (e) {}
 
-  // ---------- English / Hindi ----------
-  var HI = {
+  // ---------- English / Hindi / Marwadi ----------
+  // wording for each language: English text first, translation after the colon
+  var WORDS = {
+ hi: {
  "A": "",
  "bhishek": "अभिषेक",
  "&": "और",
@@ -745,10 +747,162 @@ html[lang=hi] .hi-text,html[lang=hi] [data-say]{font-family:'Tiro Devanagari Hin
  "Midnight": "गहरी रात",
  "Blush pink": "हल्का गुलाबी",
  "Teal": "हरा-नीला"
-};
+},
+ mwr: {
+ "A": "",
+ "bhishek": "अभिषेक",
+ "&": "अर",
+ "Rashi": "राशि",
+ "bhishek & Rashi": "अभिषेक अर राशि",
+ "Dear": "घणा मानीता",
+ "Guest": "पावणा",
+ ", you are invited": ", पधारो म्हारै ब्याव में",
+ "Open invitation": "नूंतो खोलो",
+ "Together with our families, we joyfully invite you to celebrate our union and bless the beginning of our life together.": "म्हे म्हारा परिवारां सागै आपनै म्हारै ब्याव रै उच्छब में घणै हरख सूं नूंतो देवां हां। पधारजो अर म्हारै नूवै जीवण नै आपरी आसीस दीजो।",
+ "The bride and groom": "बींद-बींदणी",
+ "TWO HEARTS, ONE JOURNEY": "दो हिवड़ा, एक सफर",
+ "Grandson of": "सुपौत्र",
+ "Granddaughter of": "सुपौत्री",
+ "Son of": "सुपुत्र",
+ "Daughter of": "सुपुत्री",
+ "Smt. Leelabai &": "श्रीमती लीलाबाई अर",
+ "Lt. Shri Madanlal Dhariwal": "स्व. श्री मदनलाल धारीवाल",
+ "Smt. Bimladevi &": "श्रीमती बिमलादेवी अर",
+ "Lt. Shri Pushapchand Singhvi": "स्व. श्री पुष्पचंद सिंघवी",
+ "Smt. Madhubala &": "श्रीमती मधुबाला अर",
+ "Shri Prakash Dhariwal": "श्री प्रकाश धारीवाल",
+ "Smt. Pushpa &": "श्रीमती पुष्पा अर",
+ "Shri Kishor Singhvi": "श्री किशोर सिंघवी",
+ "Mark your calendar": "तारीख याद राखजो",
+ "Save the Date": "शुभ तिथि",
+ "19 & 20 FEBRUARY 2027": "19 अर 20 फरवरी 2027",
+ "19 & 20 February 2027": "19 अर 20 फरवरी 2027",
+ "Days": "दिन",
+ "Hours": "घंटा",
+ "Mins": "मिनट",
+ "Secs": "सेकंड",
+ "Salt Lake, Kolkata": "सॉल्ट लेक, कोलकाता",
+ "কলকাতা": "कोलकाता",
+ "City of Joy": "हरख री नगरी",
+ "Salt Lake": "सॉल्ट लेक",
+ "Bhaar chai": "कुल्हड़ री चाय",
+ "Rosogolla": "रसगुल्लो",
+ "Yellow taxis": "पीली टैक्सी",
+ "Trams": "ट्राम",
+ "Open in Google Maps": "गूगल मैप्स में देखो",
+ "Our dates await": "शुभ घड़ी आवै है",
+ "Every love story waits for its auspicious moment. Here is ours.": "हर प्रीत री कहाणी आपरै शुभ मुहूरत री बाट जोवै। ओ है म्हारो।",
+ "Scroll to unveil": "आगै सरकावो",
+ "Two days of celebration": "दो दिन रो उच्छब",
+ "WEDDING FESTIVITIES": "ब्याव रा नेगचार",
+ "Day one": "पैलो दिन",
+ "Day two": "दूजो दिन",
+ "Friday, 19 February 2027": "शुक्रवार, 19 फरवरी 2027",
+ "Saturday, 20 February 2027": "शनिवार, 20 फरवरी 2027",
+ "Mayra": "मायरो",
+ "Sangeet": "संगीत",
+ "Haldi": "हळदी",
+ "Shaadi": "ब्याव",
+ "Reception": "रिसेप्शन",
+ "Fri 19 · Morning": "शुक्र 19 · सवेरै",
+ "Fri 19 · Evening": "शुक्र 19 · सिंझ्या",
+ "Sat 20 · Morning": "शनि 20 · सवेरै",
+ "Sat 20 · Evening": "शनि 20 · सिंझ्या",
+ "11:30 AM onwards": "सवेरै 11:30 बज्यां सूं",
+ "6 PM onwards": "सिंझ्या 6 बज्यां सूं",
+ "8:30 AM onwards": "सवेरै 8:30 बज्यां सूं",
+ "5 PM onwards": "सिंझ्या 5 बज्यां सूं",
+ "7 PM onwards": "सिंझ्या 7 बज्यां सूं",
+ "A Rajasthani morning of bandhani, leheriya and folk songs, as the maternal family arrives with gifts and blessings.": "बांधणी, लहरियो अर लोकगीतां सूं सजी राजस्थानी सवेर, जद नानाणै वाळा भेंट अर आसीस लेय'र पधारैला।",
+ "A night of music, dance and the exchange of rings, with both families taking the stage.": "गीत, नाच अर सगाई री बींटी री रात, जद दोनूं परिवार मंच माथै रंग जमावैला।",
+ "A morning of turmeric, marigolds and laughter, as both families shower us with haldi and blessings.": "हळदी, गेंदै रा फूल अर हंसी-ठिठोळी री सवेर, जद दोनूं परिवार म्हांनै हळदी लगा'र आसीस देवैला।",
+ "As the evening settles in, we take our pheras with Jain rites and blessings, and promise each other forever.": "ढळती सिंझ्या में म्हे जैन विधि अर आसीस सागै फेरा लेवांला अर सदा साथ निभावण रो वचन देवांला।",
+ "Join us for dinner, music and dancing as we celebrate our first evening as husband and wife.": "पति-पत्नी रै रूप में म्हारी पैली सिंझ्या रै उच्छब में पधारजो। जीमण, संगीत अर नाच सागै हरख मनावांला।",
+ "Dress code": "पैरवास",
+ "Her": "महिलावां",
+ "Him": "पुरुष",
+ "Dress in vibrant hues, traditional prints and a touch of Rajasthani charm": "चटक रंग, पारंपरिक छापा अर थोड़ी-सी राजस्थानी शान",
+ "Leheriya / Chunari": "लहरियो / चूंदड़ी",
+ "Rajasthani Kurta / Bandhgala": "राजस्थानी कुड़तो / बंदगळो",
+ "Chic western wear, a touch of sparkle & your dancing shoes!": "फूटरो वेस्टर्न पैरवास, थोड़ी चमक अर नाचण वाळा जूता!",
+ "Shimmery Dresses / Evening Gowns": "चमकीली ड्रेस / ईवनिंग गाउन",
+ "Suits / Smart Western Formals": "सूट / स्मार्ट वेस्टर्न फ़ॉर्मल",
+ "A 2 States theme, where Bengal meets Tamil Nadu with a twist.": "2 स्टेट्स थीम, जठै बंगाल अर तमिलनाडु मिलै एक नूवै अंदाज में।",
+ "Tamil / Bengali attire": "तमिल / बंगाली पैरवास",
+ "Bengali Dhoti Kurta / Tamil Veshti": "बंगाली धोती-कुड़तो / तमिल वेष्टि",
+ "Graceful traditional wear in warm, festive shades, with a touch of gold": "उच्छब रा रंगां में सोवणो पारंपरिक पैरवास, सोनै री झलक सागै",
+ "Traditional attire": "पारंपरिक पैरवास",
+ "Traditional glamour with an evening sparkle: jewel tones, rich embroidery and festive shine": "सिंझ्या री चमक सागै पारंपरिक ठाठ: गैरा रंग, भरवां कसीदो अर उच्छब री रौनक",
+ "Groom's side": "बींद पख",
+ "Bride's side": "बींदणी पख",
+ "Vedam Lawns · Map": "वेदम लॉन्स · मैप",
+ "The 12 Square · Map": "द 12 स्क्वायर · मैप",
+ "Green Park, The Stadel · Map": "ग्रीन पार्क, द स्टेडल · मैप",
+ "Our story in pictures": "फोटुवां में म्हारी कहाणी",
+ "MOMENTS": "यादगार पल",
+ "Share your photos with us using": "आपरी फोटुवां इण हैशटैग सागै म्हांसूं बांटो",
+ "Tap to copy": "कॉपी करण खातर दबावो",
+ "Copied! Add it to your posts": "कॉपी हुयग्यो! आपरी पोस्ट में जोड़ो",
+ "Two hearts, two families, one beautiful beginning.": "दो हिवड़ा, दो परिवार, एक सोवणी सरुआत।",
+ "It wouldn't be complete without you.": "आपरै बिना आ अधूरी रैसी।",
+ "Add to calendar": "कैलेंडर में जोड़ो",
+ "Added to your calendar": "कैलेंडर में जुड़ग्यो",
+ "Relive the invitation": "नूंतो फेरूं देखो",
+ "Invitation cover": "नूंतै रो पैलो पानो",
+ "Abhishek and Rashi monogram": "अभिषेक अर राशि रो मोनोग्राम",
+ "Welcome": "स्वागत",
+ "Jain emblem with the motto Parasparopagraho Jivanam": "जैन प्रतीक, परस्परोपग्रहो जीवानाम्",
+ "Scroll down": "नीचै सरकावो",
+ "The couple": "बींद-बींदणी",
+ "Abhishek as a little boy": "टाबरपणै में अभिषेक",
+ "Rashi as a little girl": "टाबरपणै में राशि",
+ "Save the date": "शुभ तिथि",
+ "Kolkata at dusk: the Howrah Bridge over the Hooghly with the sun setting behind it, country boats on the river and lamps on the ghat steps": "सिंझ्या रो कोलकाता: हुगली नदी माथै हावड़ा ब्रिज, ढळतो सूरज, नावां अर घाट माथै दीवा",
+ "Wedding festivities": "ब्याव रा नेगचार",
+ "Moments": "यादगार पल",
+ "Copy the wedding hashtag #TheRaAbtaWedding": "ब्याव रो हैशटैग #TheRaAbtaWedding कॉपी करो",
+ "Abhishek and Rashi beside a wall of musical instruments": "बाजां री भींत कनै अभिषेक अर राशि",
+ "Abhishek and Rashi in front of a golden wall": "सुनहरी भींत आगै अभिषेक अर राशि",
+ "Abhishek and Rashi at the Indian Museum, Kolkata": "इंडियन म्यूज़ियम, कोलकाता में अभिषेक अर राशि",
+ "Abhishek and Rashi smiling together at dinner": "जीमण माथै मुळकता अभिषेक अर राशि",
+ "Abhishek and Rashi on an evening out": "सिंझ्या री सैर माथै अभिषेक अर राशि",
+ "Abhishek and Rashi at home": "घरै अभिषेक अर राशि",
+ "Previous photo": "पाछली फोटू",
+ "Next photo": "आगली फोटू",
+ "Photo 1": "फोटू 1",
+ "Photo 2": "फोटू 2",
+ "Photo 3": "फोटू 3",
+ "Photo 4": "फोटू 4",
+ "Photo 5": "फोटू 5",
+ "Photo 6": "फोटू 6",
+ "Back to the beginning of the invitation": "नूंतै री सरुआत माथै पाछा चालो",
+ "Play music": "संगीत चलावो",
+ "Pause music": "संगीत रोको",
+ "Rani pink": "राणी गुलाबी",
+ "Kesariya": "केसरिया",
+ "Haldi yellow": "हळदी पीळो",
+ "Leheriya green": "लहरिया हरो",
+ "Midnight blue": "गैरो नीलो",
+ "Ice blue": "हळको नीलो",
+ "Champagne": "शैंपेन",
+ "Silver": "चांदी",
+ "Turmeric yellow": "हळदी पीळो",
+ "Marigold": "गेंदो",
+ "Ivory": "हाथीदाँत",
+ "Red": "लाल",
+ "Bridal red": "बींदणी लाल",
+ "Maroon": "मैरून",
+ "Gold": "सोनेरी",
+ "Midnight": "गैरी रात",
+ "Blush pink": "हळको गुलाबी",
+ "Teal": "हरो-नीलो"
+}
+  };
+  var TITLES = { hi: 'अभिषेक और राशि · 19 और 20 फ़रवरी 2027', mwr: 'अभिषेक अर राशि · 19 अर 20 फरवरी 2027' };
+  var HI = WORDS.hi;
   var lang = 'en', items = [], titleEn = document.title;
   function norm(t) { return t.replace(/\s+/g, ' ').trim(); }
-  function tr(t) { return lang === 'hi' && HI.hasOwnProperty(t) ? HI[t] : t; }
+  function tr(t) { return WORDS[lang] && WORDS[lang].hasOwnProperty(t) ? WORDS[lang][t] : t; }
   // text that changes while the page is open (button notes)
   function say(el, t) { el.setAttribute('data-say', t); el.textContent = tr(t); }
   function collect() {
@@ -757,7 +911,7 @@ html[lang=hi] .hi-text,html[lang=hi] [data-say]{font-family:'Tiro Devanagari Hin
       var p = n.parentElement, k = norm(n.nodeValue);
       if (!k || !p || !HI.hasOwnProperty(k) || p.closest('script,style,#lang,[data-tag-note],.cal-label')) continue;
       var lead = /^\s/.test(n.nodeValue) ? ' ' : '', tail = /\s$/.test(n.nodeValue) ? ' ' : '';
-      items.push({ n: n, en: n.nodeValue, hi: HI[k] ? lead + HI[k] + tail : '' });
+      items.push({ n: n, k: k, en: n.nodeValue, lead: lead, tail: tail });
       var script = /Great Vibes|Pinyon/.test(getComputedStyle(p).fontFamily);
       p.classList.add(script ? 'hi-name' : 'hi-text');
       if (!p.closest('svg') && parseFloat(getComputedStyle(p).fontSize) < 13) p.classList.add('hi-small');
@@ -770,9 +924,7 @@ html[lang=hi] .hi-text,html[lang=hi] [data-say]{font-family:'Tiro Devanagari Hin
       if (el.id === 'music' || el.closest('#lang')) return;
       ['aria-label', 'title', 'alt'].forEach(function (a) {
         var v = el.getAttribute(a); if (!v) return;
-        var h = HI[v];
-        if (!h && v.indexOf('Colours: ') === 0) h = 'रंग: ' + v.slice(9).split(', ').map(function (c) { return HI[c] || c; }).join(', ');
-        if (h) items.push({ el: el, a: a, en: v, hi: h });
+if (HI[v] || v.indexOf('Colours: ') === 0) items.push({ el: el, a: a, en: v });
       });
     });
   }
@@ -783,12 +935,17 @@ html[lang=hi] .hi-text,html[lang=hi] [data-say]{font-family:'Tiro Devanagari Hin
     document.head.appendChild(l);
   }
   function setLang(to) {
-    lang = to === 'hi' ? 'hi' : 'en';
-    if (lang === 'hi') loadHindiFonts();
+    lang = WORDS[to] ? to : 'en';
+    if (lang !== 'en') loadHindiFonts();
     document.documentElement.lang = lang;
-    document.title = lang === 'hi' ? 'अभिषेक और राशि · 19 और 20 फ़रवरी 2027' : titleEn;
+    document.title = TITLES[lang] || titleEn;
     items.forEach(function (it) {
-      var v = lang === 'hi' ? it.hi : it.en;
+      var v = it.en;
+      if (lang !== 'en') {
+        if (it.n) v = tr(it.k) ? it.lead + tr(it.k) + it.tail : '';
+        else if (it.en.indexOf('Colours: ') === 0) v = 'रंग: ' + it.en.slice(9).split(', ').map(tr).join(', ');
+        else v = tr(it.en);
+      }
       if (it.n) it.n.nodeValue = v; else it.el.setAttribute(it.a, v);
     });
     $$('[data-say]').forEach(function (el) { el.textContent = tr(el.getAttribute('data-say')); });
@@ -1127,10 +1284,17 @@ html[lang=hi] .hi-text,html[lang=hi] [data-say]{font-family:'Tiro Devanagari Hin
       try { localStorage.setItem('invite-lang', lang); } catch (e) {}
     });
   });
+  // Links that open in a language: ?hindi, ?marwadi or ?english (also ?lang=hi, mwr or en).
+  // A link always wins over the choice remembered on the phone.
+  var NAMES = { en: 'en', english: 'en', hi: 'hi', hindi: 'hi', mwr: 'mwr', marwadi: 'mwr', marwari: 'mwr' };
   var first = null;
-  try { first = new URLSearchParams(window.location.search).get('lang'); } catch (e) {}
+  try {
+    var q = new URLSearchParams(window.location.search);
+    first = NAMES[(q.get('lang') || '').toLowerCase()] || null;
+    if (!first) q.forEach(function (v, k) { if (!v && NAMES[k.toLowerCase()]) first = NAMES[k.toLowerCase()]; });
+  } catch (e) {}
   if (!first) { try { first = localStorage.getItem('invite-lang'); } catch (e) {} }
-  if (first === 'hi') setLang('hi');
+  if (first && first !== 'en') setLang(first);
 })();
 
 </script>
